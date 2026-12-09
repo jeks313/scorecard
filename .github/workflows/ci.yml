@@ -23,7 +23,7 @@ jobs:
         with:
           # Keep in step with the golang: tag in the Dockerfile. Explicit, not
           # go-version-file: Renovate never bumps go.mod's go directive.
-          go-version: '1.27.4'
+          go-version: '1.27.5'
           cache-dependency-path: server/go.sum
       - run: go vet ./...
       - run: go test ./...
@@ -63,7 +63,7 @@ jobs:
           fetch-depth: 0
       - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7
         with:
-          go-version: '1.27.4'
+          go-version: '1.27.5'
       # The CLI, not gitleaks-action: the action left MIT at v2.
       - name: gitleaks
         env:
