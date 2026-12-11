@@ -32,7 +32,7 @@ jobs:
         with:
           working-directory: server
           # renovate: datasource=github-releases depName=golangci/golangci-lint
-          version: v2.15.0
+          version: v2.16.0
       - name: govulncheck
         env:
           # renovate: datasource=go depName=golang.org/x/vuln
